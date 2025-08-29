@@ -1,0 +1,2 @@
+Participant,Run,Trial,Lighting,Nback,pupil_mean_mm,pupil_sd_mm,blink_rate_min,blink_count,seg_duration_s,duration_s,samples
+Nikhil_2,Run3,trial_3,Rather Dark (10–50 lux),1,10.883899838854788,4.6498595916390935,0.0,0,116.897995,,

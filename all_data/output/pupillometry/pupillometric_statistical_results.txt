@@ -1,0 +1,26 @@
+
+ANOVA for Mean_Pupil_Diameter by Lighting:
+F=44.827, p=0.000
+Tukey HSD for Mean_Pupil_Diameter by Lighting:
+                     Multiple Comparison of Means - Tukey HSD, FWER=0.05                      
+==============================================================================================
+           group1                      group2           meandiff p-adj   lower   upper  reject
+----------------------------------------------------------------------------------------------
+   Bright Light (>1000 lux) Complete Darkness (0–5 lux)   1.8285    0.0  1.3114  2.3457   True
+   Bright Light (>1000 lux)        Low Light (≈200 lux)   0.6299 0.0083  0.1128  1.1471   True
+   Bright Light (>1000 lux) Rather Bright (300–500 lux)   0.3243   0.43 -0.1967  0.8452  False
+   Bright Light (>1000 lux)     Rather Dark (10–50 lux)   1.5683    0.0  1.0386  2.0981   True
+Complete Darkness (0–5 lux)        Low Light (≈200 lux)  -1.1986    0.0 -1.6074 -0.7898   True
+Complete Darkness (0–5 lux) Rather Bright (300–500 lux)  -1.5042    0.0 -1.9179 -1.0906   True
+Complete Darkness (0–5 lux)     Rather Dark (10–50 lux)  -0.2602 0.4466 -0.6848  0.1645  False
+       Low Light (≈200 lux) Rather Bright (300–500 lux)  -0.3057 0.2549 -0.7193   0.108  False
+       Low Light (≈200 lux)     Rather Dark (10–50 lux)   0.9384    0.0  0.5137  1.3631   True
+Rather Bright (300–500 lux)     Rather Dark (10–50 lux)   1.2441    0.0  0.8147  1.6734   True
+----------------------------------------------------------------------------------------------
+ANOVA for Mean_Pupil_Diameter by N-back:
+F=-0.000, p=nan
+
+ANOVA for Adjusted_Mean_Pupil by Lighting:
+F=2.253, p=0.064
+ANOVA for Adjusted_Mean_Pupil by N-back:
+F=0.000, p=1.000
